@@ -1,14 +1,19 @@
+
 # Python Virtual Environment
 venv/
 env/
 ENV/
 
 # Python Cache Files
+=======
+# Python
+
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 
+<<<<<<< HEAD
 # ChromaDB Storage
 chroma_db/
 .chroma/
@@ -20,10 +25,28 @@ chroma_db/
 .vscode/
 .idea/
 
+=======
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+
 # OS Files
 .DS_Store
 Thumbs.db
 
+<<<<<<< HEAD
 # Logs
 *.log
 
@@ -31,13 +54,18 @@ Thumbs.db
 .ipynb_checkpoints/
 
 # Build Files
+=======
+# ChromaDB Storage
+chroma_db/
+
+# Environment Variables
+.env
+
+# Build
+
 build/
 dist/
 *.egg-info/
-
-# Test Coverage
-.coverage
-htmlcov/
 
 # Temporary Files
 *.tmp
@@ -57,5 +85,18 @@ ollama_models/
 # Local Database Files
 *.db
 *.sqlite3
+
+
+=======
+# Coverage
+.coverage
+htmlcov/
+
+# Cache
+.cache/
+
+# Temporary Files
+*.tmp
+*.temp
 
 
