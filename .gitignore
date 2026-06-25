@@ -1,0 +1,61 @@
+# Python Virtual Environment
+venv/
+env/
+ENV/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ChromaDB Storage
+chroma_db/
+.chroma/
+
+# Environment Variables
+.env
+
+# IDE Files
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Build Files
+build/
+dist/
+*.egg-info/
+
+# Test Coverage
+.coverage
+htmlcov/
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Terraform Files (if used later)
+.terraform/
+*.tfstate
+*.tfstate.backup
+
+# AWS Credentials (Never Push)
+.aws/
+
+# Ollama Models (if downloaded locally)
+ollama_models/
+
+# Local Database Files
+*.db
+*.sqlite3
+
+
