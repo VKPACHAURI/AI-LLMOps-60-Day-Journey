@@ -1,74 +1,47 @@
-# -------------------------------
-# Python Bytecode
-# -------------------------------
-__pycache__/
-*.py[cod]
-*$py.class
+# Shell history
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.viminfo
+.lesshst
 
-# -------------------------------
-# Virtual Environment
-# -------------------------------
+# Vim swap files
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+
+# Virtual environments
 venv/
-env/
 .venv/
 
-# -------------------------------
-# ChromaDB Database
-# -------------------------------
-chroma_db/
-
-# -------------------------------
-# Environment Variables
-# -------------------------------
-.env
-
-# -------------------------------
 # VS Code
-# -------------------------------
 .vscode/
 
-# -------------------------------
-# PyCharm
-# -------------------------------
-.idea/
+# ChromaDB
+chroma_db/# Shell history
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.viminfo
+.lesshst
 
-# -------------------------------
-# macOS
-# -------------------------------
-.DS_Store
+# Vim swap files
+*.swp
+*.swo
 
-# -------------------------------
-# Logs
-# -------------------------------
-*.log
+# Python cache
+__pycache__/
 
-# -------------------------------
-# Temporary Files
-# -------------------------------
-*.tmp
-*.temp
+# Virtual environments
+venv/
+.venv/
 
-# -------------------------------
-# Python Distribution
-# -------------------------------
-build/
-dist/
-*.egg-info/
+# VS Code
+.vscode/
 
-# -------------------------------
-# Jupyter Notebook
-# -------------------------------
-.ipynb_checkpoints/
-
-# -------------------------------
-# Coverage Reports
-# -------------------------------
-.coverage
-htmlcov/
-
-# -------------------------------
-# pytest
-# -------------------------------
-.pytest_cache/
-
-
+# ChromaDB
+chroma_db/
