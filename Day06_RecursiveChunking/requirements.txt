@@ -1,0 +1,8 @@
+chromadb
+requests
+beautifulsoup4
+langchain
+langchain-text-splitters
+
+
+
