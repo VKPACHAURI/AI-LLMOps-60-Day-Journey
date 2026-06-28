@@ -12,9 +12,9 @@
 ~h
 # Command Line History (newest to oldest):
 :wq!
-|2,0,1782322416,,"wq!"
+|2,0,1782653132,,"wq!"
 :q!
-|2,0,1782320480,,"q!"
+|2,0,1782577079,,"q!"
 :serial number
 |2,0,1782317241,,"serial number"
 
@@ -27,232 +27,416 @@
 # Debug Line History (newest to oldest):
 
 # Registers:
+""1	CHAR	0
+	
+	
+	# read the file 
+	
+	with open("sample.txt","r",encoding ="utf-8") as file:
+	    text = file.read()
+	
+	    print(text)
+	
+	
+|3,1,1,0,10,0,1782649113,"","","# read the file ","","with open(\"sample.txt\",\"r\",encoding =\"utf-8\") as file:","    text = file.read()","","    print(text)","",""
+"2	CHAR	0
+	
+	
+	# read the file 
+	
+	with open("sample.txt","r",encoding ="utf-8") as file:
+	    text = file.read()
+	
+	    print(text)
+	
+	
+|3,0,2,0,10,0,1782649113,"","","# read the file ","","with open(\"sample.txt\",\"r\",encoding =\"utf-8\") as file:","    text = file.read()","","    print(text)","",""
+"3	CHAR	0
+	import chromadb
+	from sentence_transformers import SentenceTransformer
+	
+	
+	# laod embedding model
+	
+	print("loading embedding model.....")
+	
+	model = SentenceTransformer("all-MiniLM-L6-v2")
+	
+	print("Embedding model loading successfully   :")
+	
+	
+	# create sample documents
+	
+	documents = [
+	        "Terraform is an Infrastructure as Code tool.",
+	        "Docker is a containerization platform.",
+	        "Kubernetes is used for container orchestration.",
+	        "Ansible is a configuration management tool.",
+	        "AWS provides cloud computing services."
+	        ]
+	
+	print("\nDocuments Loaded successfully")
+	print(f"TotalDocuments:  {len(documents)}")
+	
+	
+	# genrate embeddings
+	
+	print("\nGenrating Embeddings....")
+	
+	embeddings = model.encode(documents)
+	
+	print("Embedding Genrate Successfully...")
+	
+	
+	# print embedding details 
+	
+	print("\nEmbedding Details....")
+	
+	print("=" * 50)
+	
+	print(f"Total Embeddings: {len(embeddings)}")
+	print(f"Embedding Dimensions: {len(embeddings[0])}")
+	
+	print("\nFirst 10 values of first Embeddings.....")
+	
+	print(embeddings[0][:10])
+	
+	
+|3,0,3,0,50,0,1782577066,"import chromadb","from sentence_transformers import SentenceTransformer","","","# laod embedding model","","print(\"loading embedding model.....\")","","model = SentenceTransformer(\"all-MiniLM-L6-v2\")","","print(\"Embedding model loading successfully   :\")","","","# create sample documents","","documents = [","        \"Terraform is an Infrastructure as Code tool.\",","        \"Docker is a containerization platform.\",",>62
+|<"        \"Kubernetes is used for container orchestration.\",","        \"Ansible is a configuration management tool.\",","        \"AWS provides cloud computing services.\"","        ]","","print(\"\\nDocuments Loaded successfully\")","print(f\"TotalDocuments:  {len(documents)}\")","","","# genrate embeddings","","print(\"\\nGenrating Embeddings....\")","","embeddings = model.encode(documents)","","print(\"Embedding Genrate Successfully...\")","","","# print embedding details ","",>37
+|<"print(\"\\nEmbedding Details....\")","","print(\"=\" * 50)","","print(f\"Total Embeddings: {len(embeddings)}\")","print(f\"Embedding Dimensions: {len(embeddings[0])}\")","","print(\"\\nFirst 10 values of first Embeddings.....\")","","print(embeddings[0][:10])","",""
+"4	CHAR	0
+	import chromadb
+	from sentence_transformers import SentenceTransformer
+	
+	
+	# laod embedding model
+	
+	print("loading embedding model.....")
+	
+	model = SentenceTransformer("all-MiniLM-L6-v2")
+	
+	print("Embedding model loading successfully   :")
+	
+	
+	# create sample documents
+	
+	documents = [
+	        "Terraform is an Infrastructure as Code tool.",
+	        "Docker is a containerization platform.",
+	        "Kubernetes is used for container orchestration.",
+	        "Ansible is a configuration management tool.",
+	        "AWS provides cloud computing services."
+	        ]
+	
+	print("\nDocuments Loaded successfully")
+	print(f"TotalDocuments:  {len(documents)}")
+	
+	
+	# genrate embeddings
+	
+	print("\nGenrating Embeddings....")
+	
+	embeddings = model.encode(documents)
+	
+	print("Embedding Genrate Successfully...")
+	
+	
+	# print embedding details 
+	
+	print("\nEmbedding Details....")
+	
+	print("=" * 50)
+	
+	print(f"Total Embeddings: {len(embeddings)}")
+	print(f"Embedding Dimensions: {len(embeddings[0])}")
+	
+	print("\nFirst 10 values of first Embeddings.....")
+	
+	print(embeddings[0][:10])
+	
+	
+|3,0,4,0,50,0,1782577066,"import chromadb","from sentence_transformers import SentenceTransformer","","","# laod embedding model","","print(\"loading embedding model.....\")","","model = SentenceTransformer(\"all-MiniLM-L6-v2\")","","print(\"Embedding model loading successfully   :\")","","","# create sample documents","","documents = [","        \"Terraform is an Infrastructure as Code tool.\",","        \"Docker is a containerization platform.\",",>62
+|<"        \"Kubernetes is used for container orchestration.\",","        \"Ansible is a configuration management tool.\",","        \"AWS provides cloud computing services.\"","        ]","","print(\"\\nDocuments Loaded successfully\")","print(f\"TotalDocuments:  {len(documents)}\")","","","# genrate embeddings","","print(\"\\nGenrating Embeddings....\")","","embeddings = model.encode(documents)","","print(\"Embedding Genrate Successfully...\")","","","# print embedding details ","",>37
+|<"print(\"\\nEmbedding Details....\")","","print(\"=\" * 50)","","print(f\"Total Embeddings: {len(embeddings)}\")","print(f\"Embedding Dimensions: {len(embeddings[0])}\")","","print(\"\\nFirst 10 values of first Embeddings.....\")","","print(embeddings[0][:10])","",""
 
 # File marks:
-'0  46  5  ~/.gitignore
-|4,48,46,5,1782322416,"~/.gitignore"
-'1  11  5  ~/requiremnts.txt
-|4,49,11,5,1782322394,"~/requiremnts.txt"
-'2  101  124  ~/chromadb-learning/notes.md
-|4,50,101,124,1782322351,"~/chromadb-learning/notes.md"
-'3  70  126  ~/CosineSimilarity/notes.md
-|4,51,70,126,1782322315,"~/CosineSimilarity/notes.md"
-'4  63  122  ~/Embeddings/notes.md
-|4,52,63,122,1782322242,"~/Embeddings/notes.md"
-'5  74  19  ~/README.md
-|4,53,74,19,1782322180,"~/README.md"
-'6  27  0  ~/chromadb-learning/app.py
-|4,54,27,0,1782321145,"~/chromadb-learning/app.py"
-'7  37  0  ~/chromadb-learning/app.py
-|4,55,37,0,1782321033,"~/chromadb-learning/app.py"
-'8  36  0  ~/chromadb-learning/app.py
-|4,56,36,0,1782321033,"~/chromadb-learning/app.py"
-'9  54  0  ~/chromadb-learning/app.py
-|4,57,54,0,1782320751,"~/chromadb-learning/app.py"
+'0  39  0  ~/Day08_Chunking/.gitignore
+|4,48,39,0,1782653132,"~/Day08_Chunking/.gitignore"
+'1  166  0  ~/Day08_Chunking/README.md
+|4,49,166,0,1782653102,"~/Day08_Chunking/README.md"
+'2  1  0  ~/Day08_Chunking/requirements.txt
+|4,50,1,0,1782653066,"~/Day08_Chunking/requirements.txt"
+'3  33  0  ~/Day08_Chunking/app.py
+|4,51,33,0,1782652075,"~/Day08_Chunking/app.py"
+'4  26  0  ~/Day08_Chunking/app.py
+|4,52,26,0,1782651049,"~/Day08_Chunking/app.py"
+'5  26  0  ~/Day08_Chunking/app.py
+|4,53,26,0,1782651049,"~/Day08_Chunking/app.py"
+'6  24  0  ~/Day08_Chunking/app.py
+|4,54,24,0,1782651016,"~/Day08_Chunking/app.py"
+'7  24  0  ~/Day08_Chunking/app.py
+|4,55,24,0,1782651016,"~/Day08_Chunking/app.py"
+'8  24  0  ~/Day08_Chunking/app.py
+|4,56,24,0,1782651016,"~/Day08_Chunking/app.py"
+'9  24  0  ~/Day08_Chunking/app.py
+|4,57,24,0,1782651016,"~/Day08_Chunking/app.py"
 
 # Jumplist (newest first):
--'  46  5  ~/.gitignore
-|4,39,46,5,1782322416,"~/.gitignore"
--'  1  0  ~/.gitignore
-|4,39,1,0,1782322403,"~/.gitignore"
--'  11  5  ~/requiremnts.txt
-|4,39,11,5,1782322394,"~/requiremnts.txt"
--'  11  5  ~/requiremnts.txt
-|4,39,11,5,1782322394,"~/requiremnts.txt"
--'  1  0  ~/requiremnts.txt
-|4,39,1,0,1782322383,"~/requiremnts.txt"
--'  1  0  ~/requiremnts.txt
-|4,39,1,0,1782322383,"~/requiremnts.txt"
--'  101  124  ~/chromadb-learning/notes.md
-|4,39,101,124,1782322351,"~/chromadb-learning/notes.md"
--'  101  124  ~/chromadb-learning/notes.md
-|4,39,101,124,1782322351,"~/chromadb-learning/notes.md"
--'  101  124  ~/chromadb-learning/notes.md
-|4,39,101,124,1782322351,"~/chromadb-learning/notes.md"
--'  101  124  ~/chromadb-learning/notes.md
-|4,39,101,124,1782322351,"~/chromadb-learning/notes.md"
--'  1  0  ~/chromadb-learning/notes.md
-|4,39,1,0,1782322334,"~/chromadb-learning/notes.md"
--'  1  0  ~/chromadb-learning/notes.md
-|4,39,1,0,1782322334,"~/chromadb-learning/notes.md"
--'  1  0  ~/chromadb-learning/notes.md
-|4,39,1,0,1782322334,"~/chromadb-learning/notes.md"
--'  1  0  ~/chromadb-learning/notes.md
-|4,39,1,0,1782322334,"~/chromadb-learning/notes.md"
--'  70  126  ~/CosineSimilarity/notes.md
-|4,39,70,126,1782322315,"~/CosineSimilarity/notes.md"
--'  70  126  ~/CosineSimilarity/notes.md
-|4,39,70,126,1782322315,"~/CosineSimilarity/notes.md"
--'  70  126  ~/CosineSimilarity/notes.md
-|4,39,70,126,1782322315,"~/CosineSimilarity/notes.md"
--'  70  126  ~/CosineSimilarity/notes.md
-|4,39,70,126,1782322315,"~/CosineSimilarity/notes.md"
--'  70  126  ~/CosineSimilarity/notes.md
-|4,39,70,126,1782322315,"~/CosineSimilarity/notes.md"
--'  70  126  ~/CosineSimilarity/notes.md
-|4,39,70,126,1782322315,"~/CosineSimilarity/notes.md"
--'  70  126  ~/CosineSimilarity/notes.md
-|4,39,70,126,1782322315,"~/CosineSimilarity/notes.md"
--'  70  126  ~/CosineSimilarity/notes.md
-|4,39,70,126,1782322315,"~/CosineSimilarity/notes.md"
--'  1  0  ~/CosineSimilarity/notes.md
-|4,39,1,0,1782322299,"~/CosineSimilarity/notes.md"
--'  1  0  ~/CosineSimilarity/notes.md
-|4,39,1,0,1782322299,"~/CosineSimilarity/notes.md"
--'  1  0  ~/CosineSimilarity/notes.md
-|4,39,1,0,1782322299,"~/CosineSimilarity/notes.md"
--'  1  0  ~/CosineSimilarity/notes.md
-|4,39,1,0,1782322299,"~/CosineSimilarity/notes.md"
--'  1  0  ~/CosineSimilarity/notes.md
-|4,39,1,0,1782322299,"~/CosineSimilarity/notes.md"
--'  1  0  ~/CosineSimilarity/notes.md
-|4,39,1,0,1782322299,"~/CosineSimilarity/notes.md"
--'  1  0  ~/CosineSimilarity/notes.md
-|4,39,1,0,1782322299,"~/CosineSimilarity/notes.md"
--'  1  0  ~/CosineSimilarity/notes.md
-|4,39,1,0,1782322299,"~/CosineSimilarity/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  63  122  ~/Embeddings/notes.md
-|4,39,63,122,1782322242,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  1  0  ~/Embeddings/notes.md
-|4,39,1,0,1782322236,"~/Embeddings/notes.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  74  19  ~/README.md
-|4,39,74,19,1782322180,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1782322165,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1782322165,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1782322165,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1782322165,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1782322165,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1782322165,"~/README.md"
+-'  39  0  ~/Day08_Chunking/.gitignore
+|4,39,39,0,1782653132,"~/Day08_Chunking/.gitignore"
+-'  1  0  ~/Day08_Chunking/.gitignore
+|4,39,1,0,1782653125,"~/Day08_Chunking/.gitignore"
+-'  166  0  ~/Day08_Chunking/README.md
+|4,39,166,0,1782653102,"~/Day08_Chunking/README.md"
+-'  166  0  ~/Day08_Chunking/README.md
+|4,39,166,0,1782653102,"~/Day08_Chunking/README.md"
+-'  1  0  ~/Day08_Chunking/README.md
+|4,39,1,0,1782653075,"~/Day08_Chunking/README.md"
+-'  1  0  ~/Day08_Chunking/README.md
+|4,39,1,0,1782653075,"~/Day08_Chunking/README.md"
+-'  1  0  ~/Day08_Chunking/requirements.txt
+|4,39,1,0,1782653066,"~/Day08_Chunking/requirements.txt"
+-'  1  0  ~/Day08_Chunking/requirements.txt
+|4,39,1,0,1782653066,"~/Day08_Chunking/requirements.txt"
+-'  1  0  ~/Day08_Chunking/requirements.txt
+|4,39,1,0,1782653066,"~/Day08_Chunking/requirements.txt"
+-'  1  0  ~/Day08_Chunking/requirements.txt
+|4,39,1,0,1782653066,"~/Day08_Chunking/requirements.txt"
+-'  33  0  ~/Day08_Chunking/app.py
+|4,39,33,0,1782652075,"~/Day08_Chunking/app.py"
+-'  33  0  ~/Day08_Chunking/app.py
+|4,39,33,0,1782652075,"~/Day08_Chunking/app.py"
+-'  33  0  ~/Day08_Chunking/app.py
+|4,39,33,0,1782652075,"~/Day08_Chunking/app.py"
+-'  33  0  ~/Day08_Chunking/app.py
+|4,39,33,0,1782652075,"~/Day08_Chunking/app.py"
+-'  33  0  ~/Day08_Chunking/app.py
+|4,39,33,0,1782652075,"~/Day08_Chunking/app.py"
+-'  33  0  ~/Day08_Chunking/app.py
+|4,39,33,0,1782652075,"~/Day08_Chunking/app.py"
+-'  33  0  ~/Day08_Chunking/app.py
+|4,39,33,0,1782652075,"~/Day08_Chunking/app.py"
+-'  33  0  ~/Day08_Chunking/app.py
+|4,39,33,0,1782652075,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651938,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651938,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651938,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651938,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651938,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651938,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651938,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651938,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651049,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651049,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651049,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651049,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651049,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651049,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651049,"~/Day08_Chunking/app.py"
+-'  26  0  ~/Day08_Chunking/app.py
+|4,39,26,0,1782651049,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651030,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651016,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651016,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651016,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651016,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651016,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651016,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651016,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782651016,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  25  0  ~/Day08_Chunking/app.py
+|4,39,25,0,1782650997,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782650978,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782650978,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782650978,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782650978,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782650978,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782650978,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782650978,"~/Day08_Chunking/app.py"
+-'  24  0  ~/Day08_Chunking/app.py
+|4,39,24,0,1782650978,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
+-'  21  19  ~/Day08_Chunking/app.py
+|4,39,21,19,1782650910,"~/Day08_Chunking/app.py"
 
 # History of marks within files (newest to oldest):
+
+> ~/Day08_Chunking/.gitignore
+	*	1782653130	0
+	"	39	0
+	^	39	0
+	.	38	0
+	+	36	5
+	+	38	0
+
+> ~/Day08_Chunking/README.md
+	*	1782653100	0
+	"	166	0
+	^	166	0
+	.	165	0
+	+	159	75
+	+	161	0
+	+	165	0
+
+> ~/Day08_Chunking/requirements.txt
+	*	1782653064	0
+	"	1	0
+
+> ~/Day08_Chunking/app.py
+	*	1782652073	0
+	"	33	0
+	^	33	0
+	.	33	0
+	+	1	37
+	+	1	67
+	+	2	0
+	+	8	4
+	+	12	0
+	+	21	9
+	+	16	17
+	+	21	19
+	+	23	41
+	+	16	23
+	+	33	0
+
+> ~/Day08_Chunking/sample.txt
+	*	1782648344	0
+	"	9	258
+	^	9	259
+	.	9	258
+	+	9	258
+
+> ~/Day07_Embeddings/app.py
+	*	1782577111	0
+	"	114	0
+	^	3	0
+	.	1	39
+	+	1	39
 
 > ~/.gitignore
 	*	1782322413	0

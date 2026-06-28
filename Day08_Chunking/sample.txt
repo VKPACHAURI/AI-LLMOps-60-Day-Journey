@@ -1,0 +1,9 @@
+Docker is an open-source containerization platform that allows developers to package applications and their dependencies into lightweight containers. Containers ensure consistency across different environments and simplify application deployment.
+
+Kubernetes is an orchestration platform that automates the deployment, scaling, and management of containerized applications. It manages clusters of nodes and ensures high availability of workloads.
+
+Terraform is an Infrastructure as Code (IaC) tool developed by HashiCorp. It allows engineers to define cloud infrastructure using configuration files and automatically provision resources across multiple cloud providers.
+
+Jenkins is a popular CI/CD automation server used to build, test, and deploy applications. It supports plugins that integrate with various DevOps tools and cloud platforms.
+
+Amazon Web Services (AWS) provides a wide range of cloud computing services, including compute, storage, networking, databases, machine learning, and serverless computing. AWS enables organizations to build scalable, secure, and highly available applications.

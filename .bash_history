@@ -56,3 +56,72 @@ cd Embeddings/
 ls
 vi concept_embedded
 ls
+python -m venv venv
+python3 -m venv venv
+source  venv/bin/activate
+ls
+cd Day07_Embeddings/
+ls 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+vi app.py 
+python app.py 
+cd /home/ubuntu
+git add Day07_Embeddings/
+git commit -m "Day 07 - Embeddings and Semantic Search using ChromaDB"
+cd Day07
+ls
+cd Day07_Embeddings
+ls
+ls -la
+vi .gitignore 
+cd ..
+git add Day07_Embeddings/
+git commit -m "Day 07 - Embeddings and Semantic Search using ChromaDB"
+git pull origin main --rebase
+git stash -- .bash_history .viminfo
+git push origin main
+python3 -m venv venv
+source venv/bin/activate
+ls 
+cd Day07_Embeddings/
+ls 
+vi app.py 
